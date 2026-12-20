@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "sheepkaura",
+  "version": "${version}",
+  "name": "SHEEPkAURA",
+  "description": "Client-side Kill Aura cheat mod for Minecraft Fabric 1.21.11. Automatically attacks the nearest living entity within range. Intended for single-player / educational use only.",
+  "authors": ["SHEEPkAURA"],
+  "contact": {},
+  "license": "MIT",
+  "icon": "assets/sheepkaura/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.sheepkaura.SHEEPkAURAMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.2",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  },
+  "suggests": {},
+  "breaks": {},
+  "conflicts": {},
+  "custom": {
+    "modmenu": {
+      "links": {
+        "modmenu.discord": "https://discord.gg/"
+      }
+    }
+  }
+}
