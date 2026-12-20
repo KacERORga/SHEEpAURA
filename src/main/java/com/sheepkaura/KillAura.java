@@ -121,7 +121,8 @@ public class KillAura {
         float yaw = (float) (Math.toDegrees(Math.atan2(dz, dx)) - 90.0);
         float pitch = (float) (-Math.toDegrees(Math.atan2(dy, dist)));
 
-        mc.player.setYaw(yaw);
-        mc.player.setPitch(Mth.clamp(pitch, -90.0f, 90.0f));
+        // Mojang mappings in 1.21.11: yaw == yRot, pitch == xRot.
+        mc.player.setYRot(yaw);
+        mc.player.setXRot(Mth.clamp(pitch, -90.0f, 90.0f));
     }
 }
